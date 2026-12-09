@@ -1,0 +1,11 @@
+-proc:none
+-d
+/tmp/out
+src/main/java/com/cracktier/Api.java
+src/main/java/com/cracktier/CrackTierMod.java
+src/main/java/com/cracktier/TagText.java
+src/main/java/com/cracktier/TierCache.java
+src/main/java/com/cracktier/TierConfig.java
+src/main/java/com/cracktier/TierSettingsScreen.java
+src/main/java/com/cracktier/mixin/EntityRendererMixin.java
+src/main/java/com/cracktier/mixin/PlayerListHudMixin.java
