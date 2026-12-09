@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "package": "com.cracktier.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "EntityRendererMixin",
+    "PlayerListHudMixin"
+  ]
+}
