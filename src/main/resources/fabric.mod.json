@@ -1,14 +1,15 @@
 {
   "schemaVersion": 1,
   "id": "cracktier",
-  "version": "${version}",
-  "name": "CrackTier",
-  "description": "Shows CrackTier tiers next to player names (nametags and tab list).",
-  "authors": ["CrackTier"],
+  "version": "1.1.0",
+  "name": "CrackTiers",
+  "description": "Shows CrackTier tiers next to player names (nametags and tab list). Open the CrackTiers menu with a key or from Mod Menu.",
+  "authors": ["OSHINOK0"],
   "license": "MIT",
   "environment": "client",
   "entrypoints": {
-    "client": ["com.cracktier.CrackTierMod"]
+    "client": ["com.cracktier.CrackTierMod"],
+    "modmenu": ["com.cracktier.CrackTiersModMenu"]
   },
   "mixins": ["cracktier.mixins.json"],
   "depends": {
@@ -16,5 +17,8 @@
     "minecraft": "~1.21.11",
     "java": ">=21",
     "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
   }
 }
